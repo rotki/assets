@@ -72,3 +72,5 @@ INSERT INTO assets(identifier, name, type) VALUES('eip155:43114/erc20:0xfc421aD3
 *
 INSERT INTO assets(identifier, name, type) VALUES('eip155:100/erc20:0xfc421aD3C883Bf9E7C4f42dE845C4e4405799e73', 'Gho Token', 'C'); INSERT INTO evm_tokens(identifier, token_kind, chain, address, decimals, protocol) VALUES('eip155:100/erc20:0xfc421aD3C883Bf9E7C4f42dE845C4e4405799e73', 'A', 100, '0xfc421aD3C883Bf9E7C4f42dE845C4e4405799e73', 18, NULL); INSERT INTO common_asset_details(identifier, symbol, coingecko, cryptocompare, forked, started, swapped_for) VALUES('eip155:100/erc20:0xfc421aD3C883Bf9E7C4f42dE845C4e4405799e73', 'GHO', 'gho', NULL, NULL, 1745520310, NULL);
 *
+UPDATE common_asset_details SET coingecko='factom' WHERE identifier='FCT';
+INSERT INTO assets(identifier, name, type) VALUES('FCT', 'Factom', 'B'); INSERT INTO common_asset_details(identifier, symbol, coingecko, cryptocompare, forked, started, swapped_for) VALUES('FCT', 'FCT', 'factom', NULL, NULL, 1444003200, NULL);

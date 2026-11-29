@@ -209,7 +209,7 @@
     "42": {
       "min_schema_version": 17,
       "max_schema_version": 19,
-      "changes": 37
+      "changes": 38
     }
   }
 }

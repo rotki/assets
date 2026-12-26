@@ -209,12 +209,12 @@
     "42": {
       "min_schema_version": 17,
       "max_schema_version": 19,
-      "changes": 37
+      "changes": 9
     },
     "43": {
       "min_schema_version": 17,
       "max_schema_version": 19,
-      "changes": 7
+      "changes": 35
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "latest": 42,
+  "latest": 43,
   "updates": {
     "1": {
       "changes": 249,
@@ -210,6 +210,11 @@
       "min_schema_version": 17,
       "max_schema_version": 19,
       "changes": 37
+    },
+    "43": {
+      "min_schema_version": 17,
+      "max_schema_version": 19,
+      "changes": 1
     }
   }
 }
